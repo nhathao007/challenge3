@@ -1,0 +1,107 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+.site-header {
+  background-image: linear-gradient(green,blue) ;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 50px;
+}
+
+.site-header h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.site-header p {
+  font-size: 18px;
+}
+
+.testimonials {
+  padding: 60px 20px;
+  text-align: center;
+  background-image: linear-gradient(blue,pink);
+}
+
+.testimonials h2 {
+  font-size: 37px;
+  margin-bottom: 40px;
+  color: #222;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.testimonial-card {
+  background-image:url('logo-nike-wallpaper-work-art-8.jpg.webp') ;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  padding: 30px 20px;
+  text-align: center;
+
+    img{
+        width: 50px;
+        height: 50px;
+        max-width: 100%;
+        
+    }
+}
+
+.testimonial-card img {
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.testimonial-card h3 {
+  font-size: 20px;
+  color: #007bff;
+  margin-bottom: 5px;
+}
+
+.testimonial-card .location {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.testimonial-card .review {
+  font-size: 16px;
+  color: #555;
+  text-align: start;
+}
+
+.site-footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  background-image: url('pink, aqua');
+}
+.end{
+    width: 100%;
+    height: 30vh;
+    background-image: linear-gradient(pink,aqua);
+}
+
+
